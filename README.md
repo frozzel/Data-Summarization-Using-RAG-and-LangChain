@@ -1,8 +1,6 @@
 # Build a Chatbot for Your Data
 
-![cognitiveclass.ai logo](https://cognitiveclass.ai/images/logos/logo.png)
-
-**Estimated Time:** 60 minutes
+![Screen Shot](https://github.com/frozzel/Data-Summarization-Using-RAG-and-LangChain/blob/344fdb53b3d6ff5a54ec8074b2e6cb9d14ee6fbd/Screenshot%202025-10-08%20at%209.08.45%E2%80%AFAM.png)
 
 ---
 
